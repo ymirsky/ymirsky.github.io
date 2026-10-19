@@ -26,6 +26,9 @@ featured_in:
   - name: WIRED
     logo: /assets/logos/Wired.png
     url: https://www.wired.com/story/ai-scammers-are-better-at-building-trust-than-humans/
+  - name: Ars Technica
+    logo: /assets/logos/arstechnica.png
+    url: https://arstechnica.com/security/2024/03/hackers-can-read-private-ai-assistant-chats-even-though-theyre-encrypted/
   - name: The Washington Post
     logo: /assets/logos/wp.png
     url: https://www.washingtonpost.com/technology/2019/04/03/hospital-viruses-fake-cancerous-nodes-ct-scans-created-by-malware-trick-radiologists/
