@@ -1,4 +1,5 @@
 title: Dr. Yisroel Mirsky
+tagline: AI Security and Safety Researcher and Consultant   # shown after the name in the home page title
 author:
   name: Dr. Yisroel Mirsky
   email: yisroel(at)bgu.ac.il
@@ -21,7 +22,7 @@ nav:
   - title: Talks
     url: /#talks
   - title: Consulting
-    url: /#consulting
+    url: /consulting/
   - title: Course
     url: /course/
 

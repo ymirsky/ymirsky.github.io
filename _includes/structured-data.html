@@ -1,6 +1,7 @@
 {%- comment -%}
-  Machine-readable description of the consulting service (schema.org JSON-LD), home page only.
-  Nothing here is displayed on the page. Keep it consistent with the Consulting section in index.md.
+  Machine-readable description of the consulting service (schema.org JSON-LD), on the home and consulting pages.
+  The consulting service itself is only described on the consulting pages (page.consulting).
+  Nothing here is displayed on the page. Keep it consistent with consulting.md.
 {%- endcomment -%}
 {%- assign home_url = '/' | absolute_url -%}
 <script type="application/ld+json">
@@ -11,17 +12,18 @@
       "@type": "Person",
       "@id": "{{ home_url }}#person",
       "name": "Yisroel Mirsky",
+      "alternateName": { "@language": "he", "@value": "ישראל מירסקי" },
       "honorificPrefix": "Dr.",
       "url": "{{ home_url }}",
       "image": "{{ '/assets/members/yisroel.mirsky.jpg' | absolute_url }}",
-      "jobTitle": "Assistant Professor",
+      "jobTitle": ["Assistant Professor", "AI Security and Safety Researcher", "AI Security and Safety Consultant"],
       "worksFor": { "@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev" },
       "knowsAbout": ["AI security", "AI safety", "AI agent security", "Offensive AI", "AI red teaming", "Deepfakes", "Adversarial machine learning"],
       "sameAs": [{{ site.scholar_url | jsonify }}, "https://github.com/{{ site.minima.social_links.github }}"]
-    },
+    }{% if page.consulting %},
     {
       "@type": "Service",
-      "@id": "{{ home_url }}#consulting-service",
+      "@id": "{{ '/consulting/' | absolute_url }}#service",
       "name": "AI Security and AI Safety Consulting",
       "alternateName": [
         { "@language": "he", "@value": "ייעוץ אבטחת בינה מלאכותית" },
@@ -29,13 +31,13 @@
       ],
       "description": "Consulting for organizations concerned about data leaks, exposure and vulnerabilities arising from their use of AI tools, chatbots and agents.",
       "serviceType": ["AI security consulting", "AI safety consulting", "AI security training", "AI data leakage and exposure risk consulting"],
-      "url": "{{ home_url }}#consulting",
+      "url": "{{ '/consulting/' | absolute_url }}",
       "provider": { "@id": "{{ home_url }}#person" },
       "areaServed": [
         { "@type": "Country", "name": "Israel" },
         { "@type": "Place", "name": "Worldwide" }
       ]
-    }
+    }{% endif %}
   ]
 }
 </script>

@@ -183,33 +183,12 @@ Below is a list of selected publications. For an up-to-date list of publications
 <section class="section" id="consulting" markdown="1">
 <div class="container" markdown="1">
 
-## Consulting, Research, & Training
+## Consulting
 
-With over a decade of experience in **red teaming** and **AI security research** and as a **principal investigator in over $4 million of projects with government and industry**, I provide expert guidance to organizations navigating the complex landscape of modern AI threats. My services are designed for companies seeking to ensure the safety of their AI deployments or to defend against AI-enhanced adversaries.
+I also advise organizations on using AI safely, from preventing data leaks and exposure to finding vulnerabilities in AI systems, and give talks and training on offensive AI.
 
-### Is Your Organization's Use of AI Exposing You?
+<a class="btn" href="{{ '/consulting/' | relative_url }}">Consulting and training</a>
 
-Employees paste sensitive data into chatbots, AI agents get access to internal systems, and new AI features ship with new vulnerabilities. I help organizations find and reduce these risks:
-
-* **Data leaks:** what confidential data, personal information or source code is reaching AI tools, and where does it go?
-* **Exposure through AI agents:** what can your assistants and agents access, and what happens if someone hijacks them?
-* **Vulnerabilities in AI systems:** can the AI you build or buy withstand prompt injection, jailbreaks and model theft?
-
-### Services Offered
-
-<div class="services" markdown="1">
-
-* **Consulting** Strategic advisory and technical oversight tailored to your mission. I provide the expert review, actionable insights, and robust solutions necessary to navigate complex security and AI landscapes
-* **Training** Professional talks and training seminars delivered at all levels. From in-depth lectures covering all aspects of offensive AI to engaging invited talks at corporate events, I provide custom educational experiences tailored to your organizational needs.
-* **Research** Independent, cutting-edge investigations into emerging threat vectors and technologies. I offer specialized analysis and deep-domain exploration to stay ahead of the rapidly evolving Offensive AI frontier.
-
-</div>
-
-<div class="cta" markdown="1">
-
-**Interested in working together?** Please reach out via email at [yisroel@pegasec.io](mailto:yisroel@pegasec.io) to discuss your project or event.
-
-</div>
 </div>
 </section>
 
