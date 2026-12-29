@@ -1,0 +1,40 @@
+{%- comment -%}
+  Machine-readable description of the consulting service (schema.org JSON-LD), home page only.
+  Nothing here is displayed on the page. Keep it consistent with the Consulting section in index.md.
+{%- endcomment -%}
+{%- assign home_url = '/' | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ home_url }}#person",
+      "name": "Yisroel Mirsky",
+      "honorificPrefix": "Dr.",
+      "url": "{{ home_url }}",
+      "image": "{{ '/assets/members/yisroel.mirsky.jpg' | absolute_url }}",
+      "jobTitle": "Assistant Professor",
+      "worksFor": { "@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev" },
+      "knowsAbout": ["AI security", "AI safety", "AI agent security", "Offensive AI", "AI red teaming", "Deepfakes", "Adversarial machine learning"],
+      "sameAs": [{{ site.scholar_url | jsonify }}, "https://github.com/{{ site.minima.social_links.github }}"]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ home_url }}#consulting-service",
+      "name": "AI Security and AI Safety Consulting",
+      "alternateName": [
+        { "@language": "he", "@value": "ייעוץ אבטחת בינה מלאכותית" },
+        { "@language": "he", "@value": "ייעוץ בטיחות בינה מלאכותית" }
+      ],
+      "serviceType": ["AI security consulting", "AI safety consulting", "AI security training"],
+      "url": "{{ home_url }}#consulting",
+      "provider": { "@id": "{{ home_url }}#person" },
+      "areaServed": [
+        { "@type": "Country", "name": "Israel" },
+        { "@type": "Place", "name": "Worldwide" }
+      ]
+    }
+  ]
+}
+</script>
