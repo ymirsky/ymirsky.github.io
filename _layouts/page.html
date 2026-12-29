@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<article class="container prose page">
+<article class="container prose page"{% if page.text_dir %} dir="{{ page.text_dir }}"{% endif %}>
 
   <header class="page-header">
     <h1 class="page-title">{{ page.title | escape }}</h1>

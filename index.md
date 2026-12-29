@@ -187,6 +187,14 @@ Below is a list of selected publications. For an up-to-date list of publications
 
 With over a decade of experience in **red teaming** and **AI security research** and as a **principal investigator in over $4 million of projects with government and industry**, I provide expert guidance to organizations navigating the complex landscape of modern AI threats. My services are designed for companies seeking to ensure the safety of their AI deployments or to defend against AI-enhanced adversaries.
 
+### Is Your Organization's Use of AI Exposing You?
+
+Employees paste sensitive data into chatbots, AI agents get access to internal systems, and new AI features ship with new vulnerabilities. I help organizations find and reduce these risks:
+
+* **Data leaks:** what confidential data, personal information or source code is reaching AI tools, and where does it go?
+* **Exposure through AI agents:** what can your assistants and agents access, and what happens if someone hijacks them?
+* **Vulnerabilities in AI systems:** can the AI you build or buy withstand prompt injection, jailbreaks and model theft?
+
 ### Services Offered
 
 <div class="services" markdown="1">
